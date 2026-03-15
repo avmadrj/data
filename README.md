@@ -78,6 +78,17 @@ This repository includes a complete MVP implementation for batch-first, evidence
 - **Database Migration**: [`sql/migrations/0001_dual_agent_corpus.sql`](sql/migrations/0001_dual_agent_corpus.sql)  
   PostgreSQL schema with batch, item, source, claim, and evidence tables.
 
+### Research Assets
+
+- **Research index**: [`docs/research/README.md`](docs/research/README.md)  
+  Overview of project-specific legal iconography research assets and database-search guidance.
+
+- **LPAI taxonomy**: [`docs/research/lpai-system.json`](docs/research/lpai-system.json)  
+  Legal-Political Allegory Index reference data with domain taxonomy, modifiers, and starter records.
+
+- **Database comparison workbook**: [`docs/research/iconocracy-database-comparison.xlsx`](docs/research/iconocracy-database-comparison.xlsx)  
+  Chapter-drafting comparison across JSTOR, CAPES, Scopus, and HeinOnline, including refined search strings.
+
 ### Utilities
 
 #### 1. Schema Validation

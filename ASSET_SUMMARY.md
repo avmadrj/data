@@ -249,12 +249,36 @@ Target domain: **Female legal allegories in Brazil/Europe (XV–XX c.)** with IC
 
 ---
 
+## Research Assets
+
+- `docs/research/README.md`
+  - Human-readable guide to the added legal-iconography reference assets
+  - Summarizes the database comparison workbook and its search strategy
+  - Documents how the LPAI taxonomy relates to the existing corpus-builder model
+
+- `docs/research/lpai-system.json`
+  - Legal-Political Allegory Index payload exported from AI Studio
+  - Includes taxonomy metadata, materiality codes, macro classes, modifiers, and starter records
+  - Suitable as a future `custom` vocabulary input for corpus-builder ingestion
+
+- `docs/research/iconocracy-database-comparison.xlsx`
+  - Research workbook comparing JSTOR, CAPES, Scopus, and HeinOnline
+  - Includes search volume, quality notes, refined queries, and authenticated-session log scaffolding
+  - Recommended strategy in workbook: JSTOR for discovery, HeinOnline for legal depth, CAPES for Brazilian coverage, Scopus for citation checks
+
+---
+
 ## File Inventory
 
 ### Documentation
 - `docs/spec-1/dual-agent-corpus-builder.md`
+- `docs/research/README.md`
 - `README.md` (updated with dual-agent section)
 - `ASSET_SUMMARY.md` (this file)
+
+### Research Data
+- `docs/research/lpai-system.json`
+- `docs/research/iconocracy-database-comparison.xlsx`
 
 ### Schemas
 - `schemas/webscout-input.schema.json`
@@ -275,7 +299,7 @@ Target domain: **Female legal allegories in Brazil/Europe (XV–XX c.)** with IC
 ### Examples
 - `examples/batch_001/` (7 generated files)
 
-**Total new files**: 13 (excluding examples)  
+**Total new files**: 16 (excluding examples)  
 **Total lines of code**: ~1,324 (utilities only)
 
 ---
