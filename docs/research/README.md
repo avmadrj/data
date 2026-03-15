@@ -6,6 +6,8 @@ This directory stores project-specific reference material for the legal iconogra
 
 - `lpai-system.json` contains the Legal-Political Allegory Index (LPAI) payload from AI Studio, including taxonomy metadata, code groups, contextual modifiers, and a starter `database_log` with Brazilian and satirical legal allegory examples.
 - `iconocracy-database-comparison.xlsx` contains the working database-comparison workbook for chapter drafting across JSTOR, CAPES, Scopus, and HeinOnline.
+- `iconocracia-memorando-pesquisa.md` contains the project research memo in Markdown, with the core problem statement, iconocracy concept, research questions, theoretical architecture, comparative scope, and methodology.
+- `relatorio-corpus-iconocracia.docx` contains the analytical corpus-mapping report in Word format, covering the bibliographic survey, jurisdiction-by-jurisdiction literature map, and the Justice/Iustitia section.
 
 ## LPAI Notes
 
@@ -35,3 +37,10 @@ This directory stores project-specific reference material for the legal iconogra
 - The workbook was generated on 13 March 2026 and is already complete for all non-authenticated sections.
 - The authenticated search log is still sparse and should be completed during institutional-login sessions.
 - If this workbook becomes an active project input, a future step would be exporting each sheet to CSV/JSON for diff-friendly tracking.
+- The corpus report DOCX was indexed from extracted text and copied into the repo without layout edits.
+
+## Document Set
+
+- The memo frames the thesis architecture: iconocracy as a regime of visibility, the visual sexual contract, three iconocratic regimes, and a four-part methodology.
+- The corpus report operationalizes the bibliography: Rechtsikonographie, national allegories by jurisdiction, Iustitia as a cross-jurisdictional axis, and corpus-building references.
+- Together with the LPAI taxonomy and database workbook, these files now form a compact research packet inside the repository.

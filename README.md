@@ -81,7 +81,7 @@ This repository includes a complete MVP implementation for batch-first, evidence
 ### Research Assets
 
 - **Research index**: [`docs/research/README.md`](docs/research/README.md)  
-  Overview of project-specific legal iconography research assets and database-search guidance.
+  Overview of project-specific legal iconography research assets, thesis memos, corpus reports, and database-search guidance.
 
 - **LPAI taxonomy**: [`docs/research/lpai-system.json`](docs/research/lpai-system.json)  
   Legal-Political Allegory Index reference data with domain taxonomy, modifiers, and starter records.

@@ -266,6 +266,16 @@ Target domain: **Female legal allegories in Brazil/Europe (XV–XX c.)** with IC
   - Includes search volume, quality notes, refined queries, and authenticated-session log scaffolding
   - Recommended strategy in workbook: JSTOR for discovery, HeinOnline for legal depth, CAPES for Brazilian coverage, Scopus for citation checks
 
+- `docs/research/iconocracia-memorando-pesquisa.md`
+  - Project memo in Markdown for the thesis problem statement, theoretical architecture, and comparative design
+  - Documents the iconocracy concept, research questions, regimes, methodology, and key references
+  - Useful as the most accessible text-first overview of the research program
+
+- `docs/research/relatorio-corpus-iconocracia.docx`
+  - Word report containing the analytical literature and corpus-mapping synthesis
+  - Covers Rechtsikonographie, national allegories, and Iustitia as the cross-jurisdictional axis
+  - Stored as a source artifact; no layout edits were applied during ingestion
+
 ---
 
 ## File Inventory
@@ -273,12 +283,14 @@ Target domain: **Female legal allegories in Brazil/Europe (XV–XX c.)** with IC
 ### Documentation
 - `docs/spec-1/dual-agent-corpus-builder.md`
 - `docs/research/README.md`
+- `docs/research/iconocracia-memorando-pesquisa.md`
 - `README.md` (updated with dual-agent section)
 - `ASSET_SUMMARY.md` (this file)
 
 ### Research Data
 - `docs/research/lpai-system.json`
 - `docs/research/iconocracy-database-comparison.xlsx`
+- `docs/research/relatorio-corpus-iconocracia.docx`
 
 ### Schemas
 - `schemas/webscout-input.schema.json`
@@ -299,7 +311,7 @@ Target domain: **Female legal allegories in Brazil/Europe (XV–XX c.)** with IC
 ### Examples
 - `examples/batch_001/` (7 generated files)
 
-**Total new files**: 16 (excluding examples)  
+**Total new files**: 18 (excluding examples)  
 **Total lines of code**: ~1,324 (utilities only)
 
 ---
